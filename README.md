@@ -1280,6 +1280,7 @@ A quick map of what changed recently and where to look in this document.
 - [GyoiThon](https://github.com/gyoisamurai/GyoiThon) - CMS and vulnerability scanner.
 - [XSStrike](https://github.com/s0md3v/XSStrike) - XSS discovery.
 - [dalfox](https://github.com/hahwul/dalfox) - XSS scanner.
+- [es-chromium](https://eyalsec.com/tools/es-chromium) - Online DOM XSS scanner.
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) - SQL injection.
 - [NoSQLMap](https://github.com/codingo/NoSQLMap) - NoSQL injection.
 - [Commix](https://github.com/commixproject/commix) - Command injection.
