@@ -2074,7 +2074,7 @@ A quick map of what changed recently and where to look in this document.
 - [Antisyphon Training](https://www.antisyphontraining.com/) - Pay-what-you-can defensive and offensive training.
 - [Black Hills Information Security](https://www.blackhillsinfosec.com/) - Training and webcasts.
 - [MalDev Academy](https://maldevacademy.com/) - Malware development and evasion.
-- [Sektor7 Institute](https://institute.sektor7.net/) - Malware development and red team courses.
+- [SEKTOR7 Institute](https://www.sektor7.institute/consumer) - Malware development and red team courses.
 - [PentesterLab](https://pentesterlab.com/) - Web and code review labs.
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security) - Free web security labs.
 - [Hack The Box Academy](https://academy.hackthebox.com/) - Offensive security paths.
