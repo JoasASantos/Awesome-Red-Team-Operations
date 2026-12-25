@@ -166,6 +166,7 @@ A quick map of what changed recently and where to look in this document.
 - [Phonebook](https://phonebook.cz/) - Domains, emails and URLs.
 - [Sherlock](https://github.com/sherlock-project/sherlock) - Username enumeration across platforms.
 - [WhatsMyName](https://github.com/WebBreacher/WhatsMyName) - Username enumeration.
+- [UserSearch](https://usersearch.com/) - Username, email and phone research with premium OSINT data from multiple providers in one platform. Some username checks need no account; full access requires an account and premium data is paid.
 - [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions/sales-navigator) - Org chart and employee mapping.
 - [CrossLinked](https://github.com/m8sec/CrossLinked) - LinkedIn employee enumeration.
 - [TeamsEnum](https://github.com/sse-secure-systems/TeamsEnum) - Microsoft Teams user enumeration.
