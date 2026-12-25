@@ -1857,6 +1857,7 @@ A quick map of what changed recently and where to look in this document.
 - [awesome-llm-security](https://github.com/corca-ai/awesome-llm-security) - LLM security.
 - [awesome-llm-attacks](https://github.com/martinholovsky/awesome-llm-attacks) - LLM attacks.
 - [Awesome-Red-Team-Operations](https://github.com/JoasASantos/Awesome-Red-Team-Operations) - This repository.
+- [VibeHacking](https://github.com/lsszz2100/VibeHacking) - AI-era security learning repository with hands-on labs, AI red-teaming chapters and a browser terminal CTF wargame.
 - [Google Drive resource folder](https://drive.google.com/drive/u/0/folders/12Mvq6kE2HJDwN2CZhEGWizyWt87YunkU) - Community shared resources.
 
 ---
