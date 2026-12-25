@@ -644,6 +644,7 @@ A quick map of what changed recently and where to look in this document.
 - [spraykatz](https://github.com/aas-n/spraykatz) - Remote procdump and pypykatz analysis.
 - [pypykatz](https://github.com/skelsec/pypykatz) - Python mimikatz implementation.
 - [SharpDPAPI](https://github.com/GhostPack/SharpDPAPI) - DPAPI credential and blob decryption.
+- [DonPAPI](https://github.com/login-securite/DonPAPI) - Dump DPAPI secrets remotely and locally, including browser credentials, Wi-Fi keys, and certificates, with a SQLite database of collected secrets.
 - [SharpChromium](https://github.com/djhohnstein/SharpChromium) - Chromium cookies, history and logins.
 - [SharpWeb](https://github.com/djhohnstein/SharpWeb) - Browser credential gathering.
 - [HackBrowserData](https://github.com/moonD4rk/HackBrowserData) - Browser data extraction.
