@@ -1783,6 +1783,7 @@ A quick map of what changed recently and where to look in this document.
 - [MITRE ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) - Technique mapping.
 - [Dradis templates](https://github.com/dradis/dradis-ce) - Report templates.
 - Pentest report templates - See SysReptor and Ghostwriter repositories for community templates.
+- [PentestOrbit](https://pentestorbit.runlocaltools.com/) - Browser-local penetration test report builder: CVSS 3.1/4.0 scoring, CWE/OWASP mapping, evidence screenshots, severity chart, print-to-PDF and Markdown export. Free core with a one-time $29 Pro license; no client vulnerability data leaves the browser.
 
 ### Report Quality Checklist
 
