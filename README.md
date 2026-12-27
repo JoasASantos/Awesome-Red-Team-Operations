@@ -156,6 +156,7 @@ A quick map of what changed recently and where to look in this document.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) - Secrets detection in git history.
 - [gitrecon](https://github.com/GONZOsint/gitrecon) - GitHub OSINT.
 - [GitHub Dorking](https://github.com/techgaun/github-dorks) - GitHub search dorks for secrets and sensitive files.
+- [Lonkero](https://login.bountyy.fi/) - Paid SaaS for attack surface mapping and vulnerability scanning.
 
 ### People, Identity and Breach Intelligence
 
