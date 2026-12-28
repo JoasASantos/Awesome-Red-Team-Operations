@@ -1139,6 +1139,7 @@ A quick map of what changed recently and where to look in this document.
 - [CloudGoat](https://github.com/RhinoSecurityLabs/cloudgoat) - Vulnerable AWS environments for practice.
 - [IAM Vulnerable](https://github.com/BishopFox/iam-vulnerable) - Practice IAM privilege escalation.
 - [Kubernetes Goat](https://github.com/madhuakula/kubernetes-goat) - Vulnerable Kubernetes cluster.
+- [quenvelt](https://github.com/Denny-Lin/quenvelt) - Read-only check of how far one Proxmox VE account or API token can reach: full control, guests and backups.
 
 ### AWS
 
