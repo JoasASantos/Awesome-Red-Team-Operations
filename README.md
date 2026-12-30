@@ -147,6 +147,7 @@ A quick map of what changed recently and where to look in this document.
 - [Netlas](https://netlas.io/) - Internet intelligence and scanning.
 - [urlscan.io](https://urlscan.io/) - Website scanning and DOM/network evidence.
 - [SecurityTrails](https://securitytrails.com/) - DNS and domain intelligence.
+- [Whoisfreaks](https://whoisfreaks.com/tools/whois/reverse/search) - Reverse WHOIS for finding an organization's domains, plus WHOIS history and subdomain lookups.
 - [crt.sh](https://crt.sh/) - Certificate transparency search.
 - [Cert Spotter](https://sslmate.com/certspotter/) - Certificate transparency monitoring.
 - [CloudEnum](https://github.com/initstring/cloud_enum) - Multi-cloud public asset enumeration.
